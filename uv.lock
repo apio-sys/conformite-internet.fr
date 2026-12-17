@@ -518,16 +518,16 @@ wheels = [
 
 [[package]]
 name = "django"
-version = "5.2.17"
+version = "5.2.20"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
     { name = "sqlparse" },
     { name = "tzdata", marker = "sys_platform == 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d5/d8/43e9d000519adceb189620b6869ff88031e046df91c2e9da72f8f6918399/django-5.2.17.tar.gz", hash = "sha256:9d4d93be539a18ab80d058eb515900e10951e04c537c5a6b394fc49528d3251f", size = 10889740, upload-time = "2026-08-04T15:04:03.173Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f3/8d/6acf296dc3bbc421d0f6b763aea6921083ae531e1c9a2b6840c1c8f3ce21/django-5.2.20.tar.gz", hash = "sha256:37a2895b4039ad388ffc8fb62603aba497b0c2fe884eb40ead3e8ad7a3ccad57", size = 10975285, upload-time = "2026-12-02T12:55:10.943Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/df/f8/ce120525ca78f12b07daf65786679c5d0b54a75285a8958d3ae55e39da35/django-5.2.17-py3-none-any.whl", hash = "sha256:f04fb3b36ee119e1af4fa1d397d5fd6cf12700f49321e84d4f4c642c5b1973db", size = 8315563, upload-time = "2026-08-04T15:03:59.1Z" },
+    { url = "https://files.pythonhosted.org/packages/57/23/f91e3911198229e639be6984c690dba7aef21c05f72390ebc5d517c01f8b/django-5.2.20-py3-none-any.whl", hash = "sha256:3b06f7a4843dea6bc14e33daf2044a40dc6df8c2105765ea03a29c64b61be0e0", size = 8320051, upload-time = "2026-12-02T12:55:05.219Z" },
 ]
 
 [[package]]
@@ -976,7 +976,7 @@ requires-dist = [
     { name = "service-identity" },
     { name = "setuptools-rust" },
     { name = "setuptools-scm" },
-    { name = "sslyze", git = "https://github.com/nabla-c0d3/sslyze?rev=e57445e771979b364c10c53dfd19fe3fed064798" },
+    { name = "sslyze", specifier = ">=7,<8" },
     { name = "statshog" },
     { name = "uwsgi" },
     { name = "wheel" },
@@ -2076,14 +2076,18 @@ wheels = [
 
 [[package]]
 name = "sslyze"
-version = "6.3.1"
-source = { git = "https://github.com/nabla-c0d3/sslyze?rev=e57445e771979b364c10c53dfd19fe3fed064798#e57445e771979b364c10c53dfd19fe3fed064798" }
+version = "7.0.0"
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
     { name = "dnspython" },
     { name = "nassl" },
     { name = "pydantic" },
     { name = "tls-parser" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/3b/fd/863e0b4e6e6b4559ded8d93c680984ba95884c398cf671942928513da2c9/sslyze-7.0.0.tar.gz", hash = "sha256:84bd14f9478fb7eedee274ac9c0488b4491439e9c16971f8f20f2c3dcec6c30f", size = 1014294, upload-time = "2026-11-29T08:42:55.491Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d3/0a/fa7bf046cf165fc6e5a334bed79c4bb7a96f3300ff97865643a0e5cdc94d/sslyze-7.0.0-py3-none-any.whl", hash = "sha256:6ebfcba494e050b252bc8ce19a59ef3fa53d166fe43b9d1ffd07a508d1e8f2d9", size = 1041093, upload-time = "2026-11-29T08:42:54.063Z" },
 ]
 
 [[package]]
